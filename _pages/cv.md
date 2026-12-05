@@ -84,6 +84,7 @@ January 2018–June 2019
 ## Technical Skills
 
 **Programming:** Python, Java, SQL.<br>
+**Formal Verification:** Lean.<br>
 **Tools and Systems:** Docker, Linux/CentOS, MySQL, LaTeX.<br>
 **Research Areas:** Succinct proofs, polynomial commitments, verifiable computation, private set intersection, and distributed systems.
 
