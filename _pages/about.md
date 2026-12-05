@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Cryptography & Verifiable Computation"
+title: "Cryptography & AI Safety"
 kicker: "Doctoral research · IMDEA Software Institute"
 page_class: research-home
 author_profile: true
@@ -42,7 +42,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3><a href="https://www.securefrontier.ai/">Frontier AI Security Residency (FASR)</a></h3>
       <p class="experience-org">ERA · Cambridge, UK</p>
-      <p>Contributed to <strong>Verity</strong>, a system for auditing AI workloads, focusing on its formal proofs in Lean.</p>
+      <p>Contributed to <strong>Verity</strong> by writing Lean proofs for AI workload audits.</p>
     </div>
   </section>
   <section class="experience-item">
@@ -50,7 +50,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3>Cryptographer</h3>
       <p class="experience-org">ExpandZK (Mystiko.Network)</p>
-      <p>I designed the core protocol for a platform that recorded over $280M in trading volume and 1M transactions during its first year. My work on decentralized auditing and ZK-rollup batching reduced transaction fees by up to 90% compared with transactions without the protocol.</p>
+      <p>Designed Mystiko’s core protocol and cut transaction fees by up to 90%.</p>
       <p class="experience-note">November 2020–December 2024 · Freelance from August 2021</p>
     </div>
   </section>
@@ -59,7 +59,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3>Researcher</h3>
       <p class="experience-org">Macao Polytechnic University · University of Bologna</p>
-      <p>I researched Internet Computer Protocol architectures, auditable confidentiality for decentralized finance, and smart contract security. My blockchain simulation work was advised by Prof. Gabriele D'Angelo.</p>
+      <p>Simulated the Internet Computer Protocol and studied privacy in DeFi.</p>
       <p class="experience-note">August 2021–August 2024</p>
     </div>
   </section>
@@ -68,7 +68,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3>Cryptography Researcher (Intern)</h3>
       <p class="experience-org">Nethermind</p>
-      <p>I optimized STARK-based proof systems to reduce argument proof size and verification complexity.</p>
+      <p>Reduced STARK proof size and verification complexity.</p>
     </div>
   </section>
   <section class="experience-item">
@@ -76,7 +76,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3>Software Engineer</h3>
       <p class="experience-org">Stealth Software Technologies · Los Angeles</p>
-      <p>I designed a private set intersection algorithm and implemented cryptographic primitives in Java.</p>
+      <p>Designed a private set intersection algorithm.</p>
       <p class="experience-note">July 2019–July 2020</p>
     </div>
   </section>
@@ -86,7 +86,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
 
 ## Education & Service
 
-My research spans succinct proof systems, polynomial commitments, and verifiable computation, with a focus on **privacy-preserving and trustworthy AI**. I started my PhD in December 2024 and expect to graduate in December 2028.
+My doctoral research covers succinct proof systems, polynomial commitments, and verifiable computation. I started my PhD in December 2024 and expect to graduate in December 2028.
 
 I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 2019. My thesis, *On Explicit Depth Robust Graphs*, was advised by [Prof. Rafail Ostrovsky](https://web.cs.ucla.edu/~rafail/). I completed my BS in Computing at Macao Polytechnic Institute in 2017.
 
