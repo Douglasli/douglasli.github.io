@@ -96,7 +96,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .profile-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 0.65rem 1.4rem; margin: 1.6rem 0 2.4rem; }
 .profile-actions a { font-size: 0.88rem; font-weight: 600; }
 .btn, a.btn, .page__content a.btn, .archive a.btn { font-family: $sans-serif; font-size: 0.85rem; font-weight: 600; line-height: 1.4; border-radius: 4px; padding: 0.7rem 1.1rem; text-decoration: none; box-shadow: none; }
-.profile-actions a.btn { padding: 0.25rem 0.65rem; margin-bottom: 0; }
+.profile-actions a.btn { padding: 0.475rem 0.875rem; margin-bottom: 0; }
 .btn--primary, a.btn--primary { background: #28604f; color: #fff; }
 .btn--primary:hover, a.btn--primary:hover { background: #173e32; color: #fff; }
 html[data-theme="dark"] .btn--primary { background: #a6d4bd; color: #17211e !important; }
