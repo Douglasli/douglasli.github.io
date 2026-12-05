@@ -19,24 +19,20 @@ I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https:
   <a href="https://scholar.google.com/citations?user=b9YANcEAAAAJ&hl=en">Google Scholar &rarr;</a>
 </div>
 
-## Research Highlight
-
-<div class="featured-research" markdown="1">
-<span class="paper-status">ACM CCS 2026</span>
-
-### Verifying cryptographic protocols with timing constraints
-
-We developed a tool that checks how deadlines affect protocol security and used it to identify weaknesses in atomic swaps.
-
-I contributed to the case study in this joint work with Itsaka Rakotonirina, Javier Gomez-Martinez, Pedro Moreno-Sanchez, and Clara Schneidewind.
-
-[Refinement-based Verification of Cryptographic Protocols with Quantitative Values](https://doi.org/10.1145/3830454.3846732) · [All publications]({{ '/publications/' | relative_url }})
-</div>
-
 <section class="residency" aria-labelledby="residency-title">
   <p class="residency__meta">UPCOMING · JANUARY–APRIL 2027</p>
   <h2 id="residency-title">MATS Research Fellow</h2>
 </section>
+
+## Selected Research
+
+<div class="featured-research" markdown="1">
+<span class="paper-status">ACM CCS 2026</span>
+### Refinement-based Verification of Cryptographic Protocols with Quantitative Values
+I contributed to the case study in this joint work with Itsaka Rakotonirina, Javier Gomez-Martinez, Pedro Moreno-Sanchez, and Clara Schneidewind.
+
+[Read the paper](https://doi.org/10.1145/3830454.3846732) · [All publications]({{ '/publications/' | relative_url }})
+</div>
 
 ## Experience
 

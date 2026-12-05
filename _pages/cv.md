@@ -18,7 +18,7 @@ redirect_from:
 **PhD in Computer Science — IMDEA Software Institute**<br>
 December 2024–present · Expected graduation: December 2028<br>
 Advisor: Prof. Dario Fiore<br>
-My research spans succinct proof systems, polynomial commitments, and verifiable computation, with a focus on privacy-preserving and trustworthy AI.
+**Privacy-preserving and trustworthy AI** is the focus of my research on succinct proof systems, polynomial commitments, and verifiable computation.
 
 **MS in Computer Science — University of California, Los Angeles (UCLA)**<br>
 September 2017–June 2019 · GPA: 3.81/4.0<br>
