@@ -42,7 +42,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     <div>
       <h3>Frontier AI Security Residency (FASR)</h3>
       <p class="experience-org">ERA · Cambridge, UK</p>
-      <p><strong>Verity</strong> audits AI workloads. I wrote machine-checked proofs in Lean for the project.</p>
+      <p>I contributed to <strong>Verity</strong>, a system for auditing AI workloads, by writing proofs in Lean.</p>
     </div>
   </section>
   <section class="experience-item">
