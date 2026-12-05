@@ -35,7 +35,7 @@ Upcoming · January–April 2027
 ### Frontier AI Security Residency (FASR)
 **ERA, Cambridge, UK** · October–December 2026
 
-- I contributed to **Verity**, a system for auditing AI workloads, by writing proofs in Lean.
+- Contributed to **Verity**, a system for auditing AI workloads, focusing on its formal proofs in Lean.
 
 ### Researcher — Macao Polytechnic University and University of Bologna
 Macao and Italy · August 2021–August 2024
