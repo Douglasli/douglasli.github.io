@@ -40,7 +40,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
   <section class="experience-item">
     <div class="experience-meta">Oct–Dec 2026</div>
     <div>
-      <h3>Frontier AI Security Residency (FASR)</h3>
+      <h3><a href="https://www.securefrontier.ai/">Frontier AI Security Residency (FASR)</a></h3>
       <p class="experience-org">ERA · Cambridge, UK</p>
       <p>Contributed to <strong>Verity</strong>, a system for auditing AI workloads, focusing on its formal proofs in Lean.</p>
     </div>

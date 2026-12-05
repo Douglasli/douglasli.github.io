@@ -32,7 +32,7 @@ Thesis: *On Explicit Depth Robust Graphs* · Advisor: Prof. Rafail Ostrovsky
 ### MASR
 Upcoming · January–April 2027
 
-### Frontier AI Security Residency (FASR)
+### [Frontier AI Security Residency (FASR)](https://www.securefrontier.ai/)
 **ERA, Cambridge, UK** · October–December 2026
 
 - Contributed to **Verity**, a system for auditing AI workloads, focusing on its formal proofs in Lean.
