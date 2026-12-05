@@ -101,6 +101,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .btn--primary:hover, a.btn--primary:hover { background: #173e32; color: #fff; }
 html[data-theme="dark"] .btn--primary { background: #a6d4bd; color: #17211e !important; }
 html[data-theme="dark"] .btn--primary:hover { background: #d2eedf; color: #17211e !important; }
+.profile-actions a.btn--primary {
+  background-color: color-mix(in srgb, var(--global-link-color) 50%, transparent);
+  color: #000 !important;
+}
+.profile-actions a.btn--primary:hover {
+  background-color: color-mix(in srgb, var(--global-link-color-hover) 50%, transparent);
+  color: #000 !important;
+}
 .page__content a.btn--mcwbibtex, .archive a.btn--mcwbibtex { background: transparent; color: var(--global-link-color) !important; border: 1px solid var(--global-border-color); padding: 0.35rem 0.6rem; font-size: 0.72rem; vertical-align: baseline; }
 .page__content a.btn--mcwbibtex:hover, .archive a.btn--mcwbibtex:hover { background: var(--research-tint); }
 
