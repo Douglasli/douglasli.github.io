@@ -29,7 +29,7 @@ Thesis: *On Explicit Depth Robust Graphs* · Advisor: Prof. Rafail Ostrovsky
 
 ## Research Experience
 
-### MASR
+### MATS Research Fellow
 Upcoming · January–April 2027
 
 ### [Frontier AI Security Residency (FASR)](https://www.securefrontier.ai/)

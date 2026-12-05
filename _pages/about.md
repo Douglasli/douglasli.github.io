@@ -21,7 +21,7 @@ I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https:
 
 <section class="residency" aria-labelledby="residency-title">
   <p class="residency__meta">UPCOMING · JANUARY–APRIL 2027</p>
-  <h2 id="residency-title">MASR</h2>
+  <h2 id="residency-title">MATS Research Fellow</h2>
 </section>
 
 ## Selected Research
