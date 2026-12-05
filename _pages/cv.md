@@ -17,7 +17,8 @@ redirect_from:
 
 **PhD in Computer Science — IMDEA Software Institute**<br>
 December 2024–present · Expected graduation: December 2028<br>
-Advisor: Prof. Dario Fiore
+Advisor: Prof. Dario Fiore<br>
+My research spans succinct proof systems, polynomial commitments, and verifiable computation, with a focus on privacy-preserving and trustworthy AI.
 
 **MS in Computer Science — University of California, Los Angeles (UCLA)**<br>
 September 2017–June 2019 · GPA: 3.81/4.0<br>
@@ -28,14 +29,13 @@ Thesis: *On Explicit Depth Robust Graphs* · Advisor: Prof. Rafail Ostrovsky
 
 ## Research Experience
 
-### PhD Student — IMDEA Software Institute
-December 2024–present
+### MASR
+Upcoming · January–April 2027
 
-- Research succinct proof systems, polynomial commitments, and verifiable computation, with a focus on privacy-preserving and trustworthy AI.
-- Contributed to the case study for refinement-based verification of cryptographic protocols with quantitative values; co-author of the ACM CCS 2026 paper (to appear).
+### Frontier AI Security Residency (FASR)
+**ERA, Cambridge, UK** · October–December 2026
 
-### Frontier AI Security Residency
-**ERA, Cambridge, UK** · October 2026–present
+- Wrote machine-checked proofs in Lean for Verity, a system for auditing AI workloads.
 
 ### Researcher — Macao Polytechnic University and University of Bologna
 Macao and Italy · August 2021–August 2024
@@ -74,7 +74,7 @@ January 2018–June 2019
 
 ## Selected Publications
 
-- **Refinement-based Verification of Cryptographic Protocol with Quantitative Values.** I. Rakotonirina, J. Gomez-Martinez, **A. Li**, P. Moreno-Sanchez, and C. Schneidewind. ACM CCS, 2026 (to appear). [Acceptance listing](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html).
+- **Refinement-based Verification of Cryptographic Protocols with Quantitative Values.** I. Rakotonirina, J. Gomez-Martinez, **A. Li**, P. Moreno-Sanchez, and C. Schneidewind. ACM CCS, 2026. [Paper](https://doi.org/10.1145/3830454.3846732). I contributed to the case study.
 - **An Auditable Confidentiality Protocol for Blockchain Transactions.** **A. Li**, G. D'Angelo, S.-K. Tang, F. Fang, and B. Gong. *Blockchain: Research and Applications*, 2025. [Paper](https://doi.org/10.1016/j.bcra.2025.100380).
 - **Implementation and Preliminary Evaluation of an Auditable Confidentiality Mechanism for DeFi.** **A. Li**, S.-K. Tang, and G. D'Angelo. IEEE ICDCS Workshops, 2023. [Paper](https://doi.org/10.1109/ICDCSW60045.2023.00015).
 - **Simulation of the Internet Computer Protocol: The Next Generation Multi-Blockchain Architecture.** L. Serena, **A. Li**, M. Zichichi, G. D'Angelo, S. Ferretti, and S.-K. Tang. IEEE/ACM DS-RT, 2022. [Paper](https://doi.org/10.1109/DS-RT55542.2022.9932122).

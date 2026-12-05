@@ -9,7 +9,7 @@ blogger-color: '#F37100'
 ---
 ## [rako2026refin](#rako2026refin)
 
-Rakotonirina, Itsaka, Gomez-Martinez, Javier, Li, Aoxuan, Moreno-Sanchez, Pedro, and Schneidewind, Clara, "[**Refinement-based Verification of Cryptographic Protocol with Quantitative Values**](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html)," In *ACM Conference on Computer and Communications Security (CCS)*, 2026 (accepted; to appear).
+Rakotonirina, Itsaka, Gomez-Martinez, Javier, Li, Aoxuan, Moreno-Sanchez, Pedro, and Schneidewind, Clara, "[**Refinement-based Verification of Cryptographic Protocols with Quantitative Values**](https://doi.org/10.1145/3830454.3846732)," In *ACM Conference on Computer and Communications Security (CCS)*, 2026.
 
 [](#rako2026refinBib)
 **BibTeX entry:**
@@ -18,12 +18,12 @@ Rakotonirina, Itsaka, Gomez-Martinez, Javier, Li, Aoxuan, Moreno-Sanchez, Pedro,
 
 ```bibtex
 @INPROCEEDINGS {rako2026refin,
-      title={Refinement-based Verification of Cryptographic Protocol with Quantitative Values},
+      title={Refinement-based Verification of Cryptographic Protocols with Quantitative Values},
       author={Rakotonirina, Itsaka and Gomez-Martinez, Javier and Li, Aoxuan and Moreno-Sanchez, Pedro and Schneidewind, Clara},
       booktitle={ACM Conference on Computer and Communications Security (CCS)},
       year={2026},
-      note={Accepted; to appear},
-      url={https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html}
+      doi={10.1145/3830454.3846732},
+      url={https://doi.org/10.1145/3830454.3846732}
 }
 ```
 

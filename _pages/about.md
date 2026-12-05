@@ -13,8 +13,6 @@ redirect_from:
 I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https://software.imdea.org/) in Madrid, advised by [Prof. Dario Fiore](https://www.dariofiore.it/).
 </div>
 
-My research spans succinct proof systems, polynomial commitments, and verifiable computation, with a focus on **privacy-preserving and trustworthy AI**. I started my PhD in December 2024 and expect to graduate in December 2028.
-
 <div class="profile-actions">
   <a class="btn btn--primary" href="{{ '/files/cv.pdf' | relative_url }}">Download CV</a>
   <a href="{{ '/publications/' | relative_url }}">Publications &rarr;</a>
@@ -22,24 +20,31 @@ My research spans succinct proof systems, polynomial commitments, and verifiable
 </div>
 
 <section class="residency" aria-labelledby="residency-title">
-  <p class="residency__meta">CURRENT · OCTOBER 2026–PRESENT</p>
-  <h2 id="residency-title">Frontier AI Security Residency</h2>
-  <p>ERA · Cambridge, UK</p>
+  <p class="residency__meta">UPCOMING · JANUARY–APRIL 2027</p>
+  <h2 id="residency-title">MASR</h2>
 </section>
 
 ## Selected Research
 
 <div class="featured-research" markdown="1">
-<span class="paper-status">ACM CCS 2026 · Accepted, to appear</span>
-### Refinement-based Verification of Cryptographic Protocol with Quantitative Values
+<span class="paper-status">ACM CCS 2026</span>
+### Refinement-based Verification of Cryptographic Protocols with Quantitative Values
 I contributed to the case study in this joint work with Itsaka Rakotonirina, Javier Gomez-Martinez, Pedro Moreno-Sanchez, and Clara Schneidewind.
 
-[View the accepted paper listing](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html) · [All publications]({{ '/publications/' | relative_url }})
+[Read the paper](https://doi.org/10.1145/3830454.3846732) · [All publications]({{ '/publications/' | relative_url }})
 </div>
 
 ## Experience
 
 <div class="experience-list">
+  <section class="experience-item">
+    <div class="experience-meta">Oct–Dec 2026</div>
+    <div>
+      <h3>Frontier AI Security Residency (FASR)</h3>
+      <p class="experience-org">ERA · Cambridge, UK</p>
+      <p>I wrote machine-checked proofs in Lean for Verity, a system for auditing AI workloads.</p>
+    </div>
+  </section>
   <section class="experience-item">
     <div class="experience-meta">2020–2024</div>
     <div>
@@ -80,6 +85,8 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
 [Full experience and CV &rarr;]({{ '/cv/' | relative_url }})
 
 ## Education & Service
+
+My research spans succinct proof systems, polynomial commitments, and verifiable computation, with a focus on **privacy-preserving and trustworthy AI**. I started my PhD in December 2024 and expect to graduate in December 2028.
 
 I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 2019. My thesis, *On Explicit Depth Robust Graphs*, was advised by [Prof. Rafail Ostrovsky](https://web.cs.ucla.edu/~rafail/). I completed my BS in Computing at Macao Polytechnic Institute in 2017.
 
