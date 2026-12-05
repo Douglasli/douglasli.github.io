@@ -64,7 +64,7 @@ November 2020–December 2024 · Freelance from August 2021
 ### Software Engineer — Stealth Software Technologies
 Los Angeles · July 2019–July 2020
 
-- Designed a private set intersection (PSI) algorithm and implemented cryptographic primitives in Java.
+- Designed a private set intersection algorithm and implemented cryptographic primitives in Java.
 - Contributed to PULSAR/VLDS (Verifiable Lean Database Systems) and SAFRN (Secure Architecture for Resilient Networks).
 
 ### Graduate Research Assistant — UCLA, Cuneiform Digital Library Initiative
