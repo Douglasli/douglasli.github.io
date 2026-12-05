@@ -40,16 +40,14 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
   <section class="experience-item">
     <div class="experience-meta">Oct–Dec 2026</div>
     <div>
-      <h3><a href="https://www.securefrontier.ai/">Frontier AI Security Residency (FASR)</a></h3>
-      <p class="experience-org">ERA · Cambridge, UK</p>
+      <h3><a href="https://www.securefrontier.ai/">Frontier AI Security Residency (FASR)</a> <span class="experience-org">— ERA · Cambridge, UK</span></h3>
       <p>Contributed to <strong>Verity</strong> by writing Lean proofs for AI workload audits.</p>
     </div>
   </section>
   <section class="experience-item">
     <div class="experience-meta">2020–2024</div>
     <div>
-      <h3>Cryptographer</h3>
-      <p class="experience-org">ExpandZK (Mystiko.Network)</p>
+      <h3>Cryptographer <span class="experience-org">— ExpandZK (Mystiko.Network)</span></h3>
       <p>Designed Mystiko’s core protocol and cut transaction fees by up to 90%.</p>
       <p class="experience-note">November 2020–December 2024 · Freelance from August 2021</p>
     </div>
@@ -57,8 +55,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
   <section class="experience-item">
     <div class="experience-meta">2021–2024</div>
     <div>
-      <h3>Researcher</h3>
-      <p class="experience-org">Macao Polytechnic University · University of Bologna</p>
+      <h3>Researcher <span class="experience-org">— Macao Polytechnic University · University of Bologna</span></h3>
       <p>Simulated the Internet Computer Protocol and studied privacy in DeFi.</p>
       <p class="experience-note">August 2021–August 2024</p>
     </div>
@@ -66,16 +63,14 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
   <section class="experience-item">
     <div class="experience-meta">Aug–Nov 2023</div>
     <div>
-      <h3>Cryptography Researcher (Intern)</h3>
-      <p class="experience-org">Nethermind</p>
+      <h3>Cryptography Researcher (Intern) <span class="experience-org">— Nethermind</span></h3>
       <p>Reduced STARK proof size and verification complexity.</p>
     </div>
   </section>
   <section class="experience-item">
     <div class="experience-meta">2019–2020</div>
     <div>
-      <h3>Software Engineer</h3>
-      <p class="experience-org">Stealth Software Technologies · Los Angeles</p>
+      <h3>Software Engineer <span class="experience-org">— Stealth Software Technologies · Los Angeles</span></h3>
       <p>Designed a private set intersection algorithm.</p>
       <p class="experience-note">July 2019–July 2020</p>
     </div>

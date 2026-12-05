@@ -125,7 +125,9 @@ html[data-theme="dark"] .btn--primary:hover { background: #d2eedf; color: #17211
 .experience-item:last-child { border-bottom: 0; }
 .experience-meta { color: var(--global-text-color-light); font-size: 0.78rem; font-variant-numeric: tabular-nums; padding-top: 0.18rem; }
 .experience-item h3 { margin: 0 0 0.2rem; font-size: 1.03rem; }
-.page__content .experience-org { font-size: 0.9rem; font-weight: 500; margin-bottom: 0.5rem; color: var(--global-link-color); }
+.experience-item h3 a { font: inherit; color: inherit; text-decoration: none; }
+.experience-item h3 a:hover, .experience-item h3 a:focus-visible { text-decoration: underline; }
+.experience-org { font-size: 0.9rem; font-weight: 500; color: var(--global-text-color-light); }
 .page__content .experience-item p { font-size: 0.94rem; margin-bottom: 0.5rem; }
 .page__content .experience-note { font-size: 0.78rem; color: var(--global-text-color-light); }
 .archive__item-title { font-family: $serif; font-size: 1.65rem; font-weight: 500; }
