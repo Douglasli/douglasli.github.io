@@ -57,14 +57,6 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
     </div>
   </section>
   <section class="experience-item">
-    <div class="experience-meta">2021–2024</div>
-    <div>
-      <h3>Researcher <span class="experience-org">— Macao Polytechnic University ; University of Bologna</span></h3>
-      <p>Simulated the Internet Computer Protocol and studied privacy in DeFi.</p>
-      <p class="experience-note">August 2021–August 2024</p>
-    </div>
-  </section>
-  <section class="experience-item">
     <div class="experience-meta">Aug–Nov 2023</div>
     <div>
       <h3>Cryptography Researcher (Intern) <span class="experience-org">— Nethermind</span></h3>
