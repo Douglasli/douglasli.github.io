@@ -10,8 +10,12 @@ redirect_from:
 ---
 
 <div class="intro" markdown="1">
-I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https://software.imdea.org/) in Madrid, advised by [Prof. Dario Fiore](https://www.dariofiore.it/).
+I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https://software.imdea.org/) in Madrid, advised by [Prof. Dario Fiore](https://www.dariofiore.it/). I started my PhD in December 2024 and expect to graduate in December 2028.
 </div>
+
+My research interests include succinct proof systems, polynomial commitments, and verifiable computation, with a focus on privacy-preserving and trustworthy AI.
+
+I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 2019. My thesis, *On Explicit Depth Robust Graphs*, was advised by [Prof. Rafail Ostrovsky](https://web.cs.ucla.edu/~rafail/).
 
 <div class="profile-actions">
   <a class="btn btn--primary" href="{{ '/files/cv.pdf' | relative_url }}">Download CV</a>
@@ -81,9 +85,7 @@ I contributed to the case study in this joint work with Itsaka Rakotonirina, Jav
 
 ## Education & Service
 
-My doctoral research covers succinct proof systems, polynomial commitments, and verifiable computation. I started my PhD in December 2024 and expect to graduate in December 2028.
-
-I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 2019. My thesis, *On Explicit Depth Robust Graphs*, was advised by [Prof. Rafail Ostrovsky](https://web.cs.ucla.edu/~rafail/). I completed my BS in Computing at Macao Polytechnic Institute in 2017.
+I completed my BS in Computing at Macao Polytechnic Institute in 2017.
 
 **Subreviewer:** Eurocrypt (2027, 2026, 2019), Asiacrypt (2026), CHES (2026), and INFOCOM (2023).<br>
 **Teaching Assistant:** Security and Cryptography; Optimization Methods, Macao Polytechnic University.
