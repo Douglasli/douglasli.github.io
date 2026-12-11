@@ -13,7 +13,7 @@ redirect_from:
 I am Aoxuan (Douglas) Li, a PhD student at the [IMDEA Software Institute](https://software.imdea.org/) in Madrid, advised by [Prof. Dario Fiore](https://www.dariofiore.it/). I started my PhD in December 2024 and expect to graduate in December 2028.
 </div>
 
-My research focuses on (zero-knowledge) proof systems and verifiable computation for privacy-preserving and trustworthy AI.
+My research focuses on (zero-knowledge) proof systems, verifiable computation, and privacy-preserving, trustworthy AI.
 
 I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 2019. My thesis, *On Explicit Depth Robust Graphs*, was advised by [Prof. Rafail Ostrovsky](https://web.cs.ucla.edu/~rafail/).
 
