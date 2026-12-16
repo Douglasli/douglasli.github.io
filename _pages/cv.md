@@ -72,8 +72,9 @@ January 2018–June 2019
 
 - Managed CentOS/MySQL infrastructure, optimized Docker backup workflows, and developed a CakePHP framework for digital heritage data.
 
-## Selected Publications
+## Selected Publications and Preprints {#selected-publications}
 
+- **ListFold: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement.** I. Cascudo, D. Cozzo, D. Fiore, A. Guimarães, and **A. Li**. Preprint, [arXiv:2612.20259](https://arxiv.org/abs/2612.20259), 2026.
 - **Refinement-based Verification of Cryptographic Protocols with Quantitative Values.** I. Rakotonirina, J. Gomez-Martinez, **A. Li**, P. Moreno-Sanchez, and C. Schneidewind. ACM CCS, 2026. [Paper](https://doi.org/10.1145/3830454.3846732). I contributed to the case study.
 - **An Auditable Confidentiality Protocol for Blockchain Transactions.** **A. Li**, G. D'Angelo, S.-K. Tang, F. Fang, and B. Gong. *Blockchain: Research and Applications*, 2025. [Paper](https://doi.org/10.1016/j.bcra.2025.100380).
 - **Implementation and Preliminary Evaluation of an Auditable Confidentiality Mechanism for DeFi.** **A. Li**, S.-K. Tang, and G. D'Angelo. IEEE ICDCS Workshops, 2023. [Paper](https://doi.org/10.1109/ICDCSW60045.2023.00015).

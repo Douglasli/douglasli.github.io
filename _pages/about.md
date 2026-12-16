@@ -31,6 +31,14 @@ I received my MS in Computer Science from [UCLA](https://www.ucla.edu/) in June 
 ## Selected Research
 
 <div class="featured-research" markdown="1">
+<span class="paper-status">Preprint · December 2026</span>
+### ListFold: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement
+Joint work with Ignacio Cascudo, Daniele Cozzo, Dario Fiore, and Antonio Guimarães.
+
+[Read on arXiv](https://arxiv.org/abs/2612.20259) · [BibTeX]({{ '/publications/bibtex#cascudo2026listfold' | relative_url }})
+</div>
+
+<div class="featured-research" markdown="1">
 <span class="paper-status">ACM CCS 2026</span>
 ### Refinement-based Verification of Cryptographic Protocols with Quantitative Values
 I contributed to the case study in this joint work with Itsaka Rakotonirina, Javier Gomez-Martinez, Pedro Moreno-Sanchez, and Clara Schneidewind.

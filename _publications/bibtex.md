@@ -7,6 +7,29 @@ doi-color: '#fcab22'
 acrobat-color: '#f70e0c'
 blogger-color: '#F37100'
 ---
+## [cascudo2026listfold](#cascudo2026listfold)
+
+Cascudo, Ignacio, Cozzo, Daniele, Fiore, Dario, Guimarães, Antonio, and Li, Aoxuan, "[**ListFold: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement**](https://arxiv.org/abs/2612.20259)," arXiv preprint arXiv:2612.20259, 2026.
+
+**BibTeX entry:**
+
+{% raw %}
+
+```bibtex
+@misc{cascudo2026listfold,
+  title={{ListFold}: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement},
+  author={Cascudo, Ignacio and Cozzo, Daniele and Fiore, Dario and Guimarães, Antonio and Li, Aoxuan},
+  howpublished={arXiv preprint arXiv:2612.20259},
+  year={2026},
+  eprint={2612.20259},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2612.20259}
+}
+```
+
+{% endraw %}
+
 ## [rako2026refin](#rako2026refin)
 
 Rakotonirina, Itsaka, Gomez-Martinez, Javier, Li, Aoxuan, Moreno-Sanchez, Pedro, and Schneidewind, Clara, "[**Refinement-based Verification of Cryptographic Protocols with Quantitative Values**](https://doi.org/10.1145/3830454.3846732)," In *ACM Conference on Computer and Communications Security (CCS)*, 2026.
