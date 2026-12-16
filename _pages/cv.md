@@ -11,7 +11,7 @@ redirect_from:
 
 [Download my research résumé (PDF)]({{ '/files/cv.pdf' | relative_url }}){: .btn .btn--primary}
 
-[Education](#education) · [Research](#research-experience) · [Industry](#industry-and-engineering-experience) · [Publications]({{ '/publications/' | relative_url }})
+[Education](#education) · [Professional Experience](#professional-experience) · [Academic Experience](#academic-experience) · [Publications](#selected-publications)
 
 ## Education
 
@@ -27,7 +27,7 @@ Thesis: *On Explicit Depth Robust Graphs* · Advisor: Prof. Rafail Ostrovsky
 **BS in Computing — Macao Polytechnic Institute**<br>
 2013–2017
 
-## Research Experience
+## Professional Experience
 
 ### MATS Research Fellow
 Upcoming · January–April 2027
@@ -37,35 +37,35 @@ Upcoming · January–April 2027
 
 - Contributed to **Verity**, a system for auditing AI workloads, focusing on its formal proofs in Lean.
 
-### Researcher — Macao Polytechnic University and University of Bologna
-Macao and Italy · August 2021–August 2024
-
-- Studied Internet Computer Protocol architectures through blockchain simulation, advised by Prof. Gabriele D'Angelo.
-- Researched auditable confidentiality for decentralized finance, distributed ledger technologies, and smart contract security.
-
-### Cryptography Researcher (Intern) — Nethermind
-August–November 2023
-
-- Optimized STARK-based proof systems, reducing argument proof size and verification complexity.
-
-### Graduate Research Assistant — UCLA, Cryptography Group
-January 2018–June 2019
-
-- Investigated explicit depth-robust graph constructions and cryptographic protocols under Prof. Rafail Ostrovsky.
-
-## Industry and Engineering Experience
-
 ### Cryptographer — ExpandZK (Mystiko.Network)
 November 2020–December 2024 · Freelance from August 2021
 
 - Designed the core protocol for Mystiko.Network; the platform recorded over $280M in trading volume and 1M transactions during its first year.
 - Designed a decentralized auditing committee mechanism and optimized ZK-rollup batching, reducing transaction fees by up to 90% compared with transactions without the protocol.
 
+### Cryptography Researcher (Intern) — Nethermind
+August–November 2023
+
+- Optimized STARK-based proof systems, reducing argument proof size and verification complexity.
+
 ### Software Engineer — Stealth Software Technologies
 Los Angeles · July 2019–July 2020
 
 - Designed a private set intersection algorithm and implemented cryptographic primitives in Java.
 - Contributed to PULSAR/VLDS (Verifiable Lean Database Systems) and SAFRN (Secure Architecture for Resilient Networks).
+
+## Academic Experience
+
+### Researcher — Macao Polytechnic University and University of Bologna
+Macao and Italy · August 2021–August 2024
+
+- Studied Internet Computer Protocol architectures through blockchain simulation, advised by Prof. Gabriele D'Angelo.
+- Researched auditable confidentiality for decentralized finance, distributed ledger technologies, and smart contract security.
+
+### Graduate Research Assistant — UCLA, Cryptography Group
+January 2018–June 2019
+
+- Investigated explicit depth-robust graph constructions and cryptographic protocols under Prof. Rafail Ostrovsky.
 
 ### Graduate Research Assistant — UCLA, Cuneiform Digital Library Initiative
 January 2018–June 2019
