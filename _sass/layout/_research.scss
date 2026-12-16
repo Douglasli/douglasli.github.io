@@ -137,6 +137,9 @@ html[data-theme="dark"] .btn--primary:hover { background: #d2eedf; color: #17211
 .archive .archive__item ul { padding-left: 1.2em; }
 .archive .archive__item strong { font-weight: 600; }
 
+.archive #selected-publications + ul { padding-inline-start: 1.2em; font-size: 0.94rem; }
+.archive #selected-publications + ul > li > strong:first-child { display: block; letter-spacing: -0.01em; }
+
 .page__footer { margin-top: 3rem; }
 .page__footer footer { max-width: 1180px; padding: 1.2rem 2rem; margin-top: 0; }
 .page__footer-copyright { font-size: 0.68rem; line-height: 1.65; }
